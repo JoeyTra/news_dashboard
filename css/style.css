@@ -1,0 +1,113 @@
+
+body {
+  background: linear-gradient(135deg, #b8d8ff,#f1e0ff);
+  font-family: Arial, Helvetica, sans-serif;
+  color:#4f4f4f;
+}
+
+.fw-bold {
+color: #0f2869;
+font-weight: 900;
+}
+
+.mb-3{
+color: #354492;
+font-weight: 600;
+padding: 30px 50px;
+}
+
+.col-md-4{
+padding: 40px 30px;
+}
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card.mb-4 {
+  color: #4f4f4f;
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.card.mb-9 {
+  color: #ea7100;
+}
+
+
+h6 {
+  color: #ff9e78;
+}
+
+a {
+  color: #302d2d; 
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #95b3ff; 
+  text-decoration: underline;
+}
+
+#weatherCity {
+  color: #37a5ff;
+  letter-spacing: 1px;
+}
+
+
+.card h5 {
+  color: #12784c; 
+  font-size: large;
+  margin-bottom: 15px;
+}
+
+.card h6 {
+  color: #0024d9; 
+  font-weight:bolder;
+  margin-bottom: 15px;
+}
+
+#rateEUR,
+#rateGBP,
+#rateJPY,
+#rateMXN,
+#rateUAH {
+  color: #ff7402;
+  font-weight: bold;
+}
+
+
+.col-md-6 .card {
+  border-top: 4px solid #ffffff; 
+}
+
+
+.container {
+  max-width: 1200px;
+}
+
+p {
+  margin-bottom: 0.5rem;
+}
+
+h5 {
+  font-weight:bold;
+}
+
+.card-body {
+  padding: 1.2rem;
+}
+
+a {
+  display: inline-block;
+  margin-top: 5px;
+}

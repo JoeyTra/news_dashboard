@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API News Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="script.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  </head>
+
+  <body class="bg-light">
+  <div class="container py-4">
+
+  <!-- HEADER -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+      <h1 class="fw-bold">News Dashboard</h1>
+      <p class="text-muted mb-0">Weather API, Currency Converter API, News API</p>
+    </div>
+    <p id="currentDate" class="text-muted">April 4, 2026</p>
+  </div>
+
+
+  <!--  BIG ARTICLE -->
+  <div class="card mb-4">
+    <img id="featuredImage" class="card-img-top d-none" alt="Featured Image">
+
+    <div class="card-body">
+      <p id="featuredSource" class="text-muted small">MSMV 4</p>
+      <h2 id="featuredTitle">Gas prices remain high in Nashville despite oil price drop</h2>
+      <p id="featuredText">Current Price and Outlook - Drivers adjust budgets, routines</p>
+      <a id="featuredLink" target="_blank">Read more →</a>
+    </div>
+  </div>
+
+  <!-- NEWS SECTION -->
+  <div class="row">
+
+    <!-- (LEFT) -->
+    <div class="col-md-8">
+
+      <h3 class="mb-3">Articles Section</h3>
+
+      <div class="row g-3">
+
+        <!-- Article 1 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article1Source" class="text-muted small"></p>
+            <h5 id="article1Title"></h5>
+            <p id="article1Text"></p>
+            <a id="article1Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 2 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article2Source" class="text-muted small"></p>
+            <h5 id="article2Title"></h5>
+            <p id="article2Text"></p>
+            <a id="article2Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 3 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article3Source" class="text-muted small"></p>
+            <h5 id="article3Title"></h5>
+            <p id="article3Text"></p>
+            <a id="article3Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 4 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article4Source" class="text-muted small"></p>
+            <h5 id="article4Title"></h5>
+            <p id="article4Text"></p>
+            <a id="article4Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 5 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article5Source" class="text-muted small"></p>
+            <h5 id="article5Title"></h5>
+            <p id="article5Text"></p>
+            <a id="article5Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 6 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article6Source" class="text-muted small"></p>
+            <h5 id="article6Title"></h5>
+            <p id="article6Text"></p>
+            <a id="article6Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 7 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article7Source" class="text-muted small"></p>
+            <h5 id="article7Title"></h5>
+            <p id="article7Text"></p>
+            <a id="article7Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 8 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article8Source" class="text-muted small"></p>
+            <h5 id="article8Title"></h5>
+            <p id="article8Text"></p>
+            <a id="article8Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+        <!-- Article 9 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <p id="article9Source" class="text-muted small"></p>
+            <h5 id="article9Title"></h5>
+            <p id="article9Text"></p>
+            <a id="article9Link" target="_blank">Read more →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+
+    <!-- RIGHT  -->
+    <div class="col-md-4">
+
+      <!-- WEATHER -->
+      <div class="card mb-9 text-center p-3">
+        <h4 id="weatherCity"></h4>
+        <p id="weatherIcon" style="font-size: 2rem;"></p>
+        <h3 id="weatherTemp"></h3>
+        <p id="weatherCondition"></p>
+        <p>Wind: <span id="weatherWind"></span></p>
+        <p id="weatherError" class="text-danger d-none"></p>
+      </div>
+
+      <!-- CURRENCY -->
+      <div class="card p-4">
+        <h6>USD Exchange Rates</h6>
+
+        <div class="d-flex justify-content-between">
+          <span>EUR</span><span id="rateEUR"></span>
+        </div>
+        <div class="d-flex justify-content-between">
+          <span>GBP</span><span id="rateGBP"></span>
+        </div>
+        <div class="d-flex justify-content-between">
+          <span>JPY</span><span id="rateJPY"></span>
+        </div>
+        <div class="d-flex justify-content-between">
+          <span>MXN</span><span id="rateMXN"></span>
+        </div>
+        <div class="d-flex justify-content-between">
+          <span>UAH</span><span id="rateUAH"></span>
+        </div>
+
+        <p id="currencyError" class="text-danger d-none"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- NEWS ERROR -->
+  <p id="newsError" class="text-danger mt-3 d-none"></p>
+
+</div>
+
+
+  </body>
+  </html>
